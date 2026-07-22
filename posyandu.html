@@ -1,0 +1,174 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Posyandu Lansia Digital</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f8f6f1;
+      padding: 30px;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 25px;
+      padding: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      border: 1px solid #ddd;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .green {
+      color: #15803d;
+    }
+
+    .blue {
+      color: #1d4ed8;
+    }
+
+    .orange {
+      color: #c2410c;
+    }
+
+    .box {
+      border-radius: 20px;
+      padding: 20px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .green-box {
+      background: #dcfce7;
+    }
+
+    .blue-box {
+      background: #dbeafe;
+      text-align: left;
+    }
+
+    .orange-box {
+      background: #ffedd5;
+    }
+
+    .queue-number {
+      font-size: 60px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    button {
+      width: 100%;
+      padding: 18px;
+      border: none;
+      border-radius: 20px;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .btn-green {
+      background: #16a34a;
+    }
+
+    .btn-blue {
+      background: #2563eb;
+    }
+
+    .btn-orange {
+      background: #f97316;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    .history-card {
+      background: #dbeafe;
+      padding: 15px;
+      border-radius: 15px;
+      margin-bottom: 15px;
+    }
+
+    .history-card p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Antrean Digital -->
+    <div class="card">
+      <h1 class="green">Antrean Digital</h1>
+
+      <div class="box green-box">
+        <p>Nomor Antrean</p>
+        <div class="queue-number green">A-12</div>
+        <p>Estimasi 15 Menit</p>
+      </div>
+
+      <button class="btn-green">Daftar Antrean</button>
+    </div>
+
+    <!-- Riwayat Kesehatan -->
+    <div class="card">
+      <h1 class="blue">Riwayat Kesehatan</h1>
+
+      <div class="history-card">
+        <p><strong>10 Mei 2026</strong></p>
+        <p>Tensi: 130</p>
+        <p>Berat: 61 Kg</p>
+        <p>Gula Darah: 120</p>
+      </div>
+
+      <div class="history-card">
+        <p><strong>10 April 2026</strong></p>
+        <p>Tensi: 135</p>
+        <p>Berat: 60 Kg</p>
+        <p>Gula Darah: 118</p>
+      </div>
+
+      <button class="btn-blue">Lihat Grafik</button>
+    </div>
+
+    <!-- Pengingat Jadwal -->
+    <div class="card">
+      <h1 class="orange">Pengingat Jadwal</h1>
+
+      <div class="box orange-box">
+        <p>Jadwal Berikutnya</p>
+        <h2>Senin, 10 Juni 2026</h2>
+        <p>Jam 08.00 WIB</p>
+      </div>
+
+      <button class="btn-orange">
+        Aktifkan Pengingat SMS
+      </button>
+    </div>
+
+  </div>
+
+</body>
+</html>
+```

@@ -23,7 +23,7 @@ class baranggudang:
         print("[Log] Mengakses data stok")
         return self.__stok
     
-    @stok.setter
+    @stok.setter    
     def stok(self, nominal_baru):
         print("[Log] Mengubah data stok")
         if not isinstance(nominal_baru, int):
